@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" width="480" height="184" role="img" aria-label="A 320 px row redistributes from 240 and 80 to 260 and 60">
+  <title>A 320 px row redistributes from 240 and 80 to 260 and 60</title>
+  <rect width="480" height="184" rx="14" fill="#172d50"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f8fcff">
+    <g font-size="16" fill="#b5c9f3" letter-spacing="1.2"><text x="25" y="31">FLEXBOX</text><text x="456" y="31" text-anchor="end">320 px</text></g>
+    <text x="26" y="79" fill="#bdc9ee" font-size="20">01</text><rect x="69" y="48" width="288" height="47" rx="6" fill="#9dbeff"/><rect x="361" y="48" width="96" height="47" rx="6" fill="#f3c381"/><g fill="#202d51" font-size="24" text-anchor="middle"><text x="213" y="80">240</text><text x="409" y="80">80</text></g>
+    <text x="26" y="142" fill="#bdc9ee" font-size="20">02</text><rect x="69" y="111" width="312" height="47" rx="6" fill="#9dbeff"/><rect x="385" y="111" width="72" height="47" rx="6" fill="#f3c381"/><g fill="#202d51" font-size="24" text-anchor="middle"><text x="225" y="143">260</text><text x="421" y="143">60</text></g>
+    <path d="M359 99v65m24-124v65" stroke="#e7ecff" stroke-width="1.8" stroke-dasharray="3 5"/><path d="M360 103h20l-4-4m4 4-4 4" fill="none" stroke="#fff" stroke-width="2"/>
+  </g>
+</svg>

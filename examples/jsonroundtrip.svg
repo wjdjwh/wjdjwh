@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" width="480" height="184" role="img" aria-label="A JSON order ID changes its last digit from 3 to 2">
+  <title>A JSON order ID changes its last digit from 3 to 2</title>
+  <rect width="480" height="184" rx="14" fill="#252348"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f8fcff">
+    <path d="M26 92H454" stroke="#8a86c5" opacity=".5"/>
+    <g letter-spacing="1.6" font-size="15"><text x="30" y="34" fill="#c0bdf1">INPUT</text><text x="30" y="124" fill="#c0bdf1">AFTER JSON.PARSE + STRINGIFY</text></g>
+    <g font-family="Consolas, 'Liberation Mono', monospace" font-size="32"><text x="30" y="74" fill="#f5f7ff" textLength="300" lengthAdjust="spacingAndGlyphs">900719925474099</text><rect x="333" y="45" width="31" height="36" rx="5" fill="#8af2d1"/><text x="348.5" y="74" text-anchor="middle" fill="#252346">3</text></g>
+    <g font-family="Consolas, 'Liberation Mono', monospace" font-size="32"><text x="30" y="163" fill="#f5f7ff" textLength="300" lengthAdjust="spacingAndGlyphs">900719925474099</text><rect x="333" y="134" width="31" height="36" rx="5" fill="#ffd28e"/><text x="348.5" y="163" text-anchor="middle" fill="#252346">2</text></g>
+    <path stroke="#a7a3e0" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" d="M418 51v82m-8-8 8 8 8-8" fill="none"/><rect x="388" y="73" width="60" height="38" rx="12" fill="#4b4378"/><text x="418" y="99" text-anchor="middle" font-size="24" fill="#ffdfb0">−1</text>
+  </g>
+</svg>

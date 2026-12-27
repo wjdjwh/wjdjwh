@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 480 184" width="480" height="184" role="img" aria-label="3 matching rows × 4 matching rows produce 12 pairs">
+  <title>3 matching rows × 4 matching rows produce 12 pairs</title>
+  <rect width="480" height="184" rx="14" fill="#103f3e"/>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="bold" fill="#f8fcff">
+    <g fill="#acdfd6" letter-spacing="1.3" font-size="16"><text x="35" y="34">TABLE A</text><text x="177" y="34">TABLE B</text><text x="325" y="34">JOIN</text></g>
+    <rect x="34" y="49" width="94" height="24" rx="4" fill="#9be4d2"/><text x="46" y="67" fill="#113e40">EX</text><path d="M83 49v24" stroke="#163640" stroke-opacity=".26"/><text x="94" y="67" fill="#163640">A1</text>
+    <rect x="34" y="78" width="94" height="24" rx="4" fill="#9be4d2"/><text x="46" y="96" fill="#113e40">EX</text><path d="M83 78v24" stroke="#163640" stroke-opacity=".26"/><text x="94" y="96" fill="#163640">A2</text>
+    <rect x="34" y="107" width="94" height="24" rx="4" fill="#9be4d2"/><text x="46" y="125" fill="#113e40">EX</text><path d="M83 107v24" stroke="#163640" stroke-opacity=".26"/><text x="94" y="125" fill="#163640">A3</text>
+    <rect x="176" y="49" width="94" height="24" rx="4" fill="#f3cb85"/><text x="188" y="67" fill="#113e40">EX</text><path d="M225 49v24" stroke="#163640" stroke-opacity=".26"/><text x="236" y="67" fill="#163640">B1</text>
+    <rect x="176" y="78" width="94" height="24" rx="4" fill="#f3cb85"/><text x="188" y="96" fill="#113e40">EX</text><path d="M225 78v24" stroke="#163640" stroke-opacity=".26"/><text x="236" y="96" fill="#163640">B2</text>
+    <rect x="176" y="107" width="94" height="24" rx="4" fill="#f3cb85"/><text x="188" y="125" fill="#113e40">EX</text><path d="M225 107v24" stroke="#163640" stroke-opacity=".26"/><text x="236" y="125" fill="#163640">B3</text>
+    <rect x="176" y="136" width="94" height="24" rx="4" fill="#f3cb85"/><text x="188" y="154" fill="#113e40">EX</text><path d="M225 136v24" stroke="#163640" stroke-opacity=".26"/><text x="236" y="154" fill="#163640">B4</text>
+    <path d="m145 96 15 15m-15 0 15-15m127 3h18m-18 9h18" stroke="#c0efe4" stroke-width="3.5" stroke-linecap="round"/>
+    <text x="383" y="35" fill="#a8edda">12 rows</text>
+    <rect x="326" y="49" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M344 49h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="326" y="78" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M344 78h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="326" y="107" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M344 107h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="326" y="136" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M344 136h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="368" y="49" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M386 49h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="368" y="78" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M386 78h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="368" y="107" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M386 107h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="368" y="136" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M386 136h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="410" y="49" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M428 49h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="410" y="78" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M428 78h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="410" y="107" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M428 107h14q4 0 4 4v16q0 4-4 4h-14z"/>
+    <rect x="410" y="136" width="36" height="24" rx="4" fill="#9be4d2"/><path fill="#f3cb85" d="M428 136h14q4 0 4 4v16q0 4-4 4h-14z"/>
+  </g>
+</svg>
